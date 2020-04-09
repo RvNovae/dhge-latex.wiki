@@ -8,5 +8,5 @@
 
 ***
 
-Bei Proxy-Problemen mit pip, kann auch das Pygments .whl file runtergeladen und dann mit pip installiert werden.  
+Bei Proxy-Problemen mit pip, kann auch das `Pygments.whl` file runtergeladen und dann mit pip installiert werden.  
 [Pygments Download](https://pypi.org/project/Pygments/#files)
