@@ -1,3 +1,3 @@
-# Welcome to the dhge-latex wiki!
+# DHGE-LaTeX Wiki
 
-## Please select a menu item on the right-hand side.
+### Bitte wählen Sie einen Menüpunkt auf der rechten Seite aus.
