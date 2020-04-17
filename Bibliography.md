@@ -1,5 +1,7 @@
-**Every time you change one or more bibliography entries, you need to perform the following steps:**
-1. Add a bibliography entry to bib.bib
-2. Compile the project once (`pdflatex.exe -synctex=1 -interaction=nonstopmode "template".tex`, if compiled manually)
-3. Run Biber (`biber.exe "template"`, if compiled manually)
-4. Compile once more
+**Bei jeder Änderung in `literatur.bib` müssen folgende Schritte durchgeführt werden:**
+1. Das Projekt kompilieren (`pdflatex.exe -synctex=1 -interaction=nonstopmode "template".tex`)
+1. Bieber ausführen (`biber.exe "template"`)
+1. Das Projekt 2x kompilieren
+***
+Werden die oben genannten Schritte nicht durchgeführt, kommt es zu Darstellungsfehlern bei Zitaten und dem Literaturverzeichnis.
+
