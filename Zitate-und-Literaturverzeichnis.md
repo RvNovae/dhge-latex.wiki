@@ -1,8 +1,14 @@
 **Zitat als Fußnote einfügen**
 
-Dafür wird der `footcite` Befehl genutzt. Dieser bietet folgende Syntax: `\footcite[Postnote]{literatur_id}`
+Dafür wird der `footcite` Befehl genutzt. Dieser bietet folgende Syntax: 
+```
+\footcite[Postnote]{literatur_id}
+```
 
-Beispiel: `\footcite[S. 42]{mapi}`
+**Beispiel:** 
+```
+\footcite[S. 42]{mapi}
+```
 
 ***
 
