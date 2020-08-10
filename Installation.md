@@ -7,6 +7,7 @@ Als Editor bieten sich beispielsweise [TeXstudio](https://www.texstudio.org/) un
 1. Mit der Update-Datei (OS abhängig .bat/.sh) kann das Template aktualisiert werden
 * ### **ACHTUNG** die Update-Datei (entsprechend OS) 
     * **überschreibt** die Dateien im build Ordner
+        * eigene Anpassungen sollten über die Dateien im Root-Ordner geschehen
     * **löscht** die mit git in Zusammenhang stehenden Ordner und Dateien (.git, .gitignore, .gitkeep)
 
 Das Projekt sollte sich nun bauen lassen.
