@@ -4,10 +4,9 @@ Als Editor bieten sich beispielsweise [TeXstudio](https://www.texstudio.org/) un
 
 ## 2 Setup
 1. Das Repository downloaden, clonen, oder die Template Funktion nutzen, um ein eigenes Repository zu erstellen.
-1. mit der update-Datei (OS abhänig .bat/.sh) kann das Template aktualisiert werden
-* ### **ACHTUNG** die update-Datei (entsprechend OS) 
+1. Mit der Update-Datei (OS abhängig .bat/.sh) kann das Template aktualisiert werden
+* ### **ACHTUNG** die Update-Datei (entsprechend OS) 
     * **überschreibt** die Dateien im build Ordner
-    * **löscht** die mit git in Zusammenhang stehenden Ordner oder Dateien (.git, .gitignore, .gitkeep)
-
+    * **löscht** die mit git in Zusammenhang stehenden Ordner und Dateien (.git, .gitignore, .gitkeep)
 
 Das Projekt sollte sich nun bauen lassen.
