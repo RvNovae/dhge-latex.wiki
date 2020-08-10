@@ -3,7 +3,7 @@
 ```
 kann mit bis zu sechs Argumenten aufgerufen werden:
 1. **Optional** Float Position, standardmäßig `h`
-1. Relativer bild-path mit oder ohne Dateiendung (relativ zum `./img` Ordner, kann in `template.tex` angepasst werden)
+1. Relativer bild-path mit oder ohne Dateiendung (relativ zum `./assets/img` Ordner, kann in `template.tex` angepasst werden)
 1. `\includegraphics` Optionen (leer lassen für Standard)
 1. Bildunterschrift
 1. Label für die Figure/Grafik
