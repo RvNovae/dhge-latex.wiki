@@ -26,4 +26,4 @@ Werden die oben genannten Schritte nicht durchgeführt, kommt es zu Darstellungs
 Wird als "Autor" eine Firma verwendet, sollten doppelte `{}` in der `literatur.bib` verwendet werden.
 Das bewirkt Wunder.
 ### Mehrere Autoren
-Mehrere Autoren können mit `and` verknüpft werden. Beispielsweise: `author={Felix Prillwitz and Oliver Kogel and Max Mustermann}`
+Mehrere Autoren können mit `and` verknüpft werden. Beispielsweise: `author={Felix Prillwitz and Oliver Kogel and 谭九鼎}`
