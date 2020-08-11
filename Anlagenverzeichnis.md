@@ -2,7 +2,7 @@
 * hierbei ist zu beachten:
     * die Anlage muss sich in einer Umgebung vom Typ `figure` oder `table` befinden
     * die Anlage benötigt eine Beschriftung `\caption{}`
-* ein Label ist nicht nötig für eine automatischen Erstellung im Anlagenverzeichnis
+* ein Label ist nicht nötig für eine automatische Verknüpfung im Anlagenverzeichnis
 * der vorgefertigte Befehl `\dhgefigure`, kann verwendet werden, da dieser beide Anforderungen erfüllt
 
 #### Beispiel:
