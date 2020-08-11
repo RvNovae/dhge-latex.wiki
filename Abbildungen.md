@@ -14,3 +14,19 @@ kann mit bis zu sechs Argumenten aufgerufen werden:
 ```latex
 \dhgefigure[h]{mapi_outgoing_illustration}{scale=0.75}{Absenden einer MAPI Nachricht}{fig:mapi}[mapi][S. 17ff]
 ```
+
+***
+
+Wir empfehlen den Befehl als Snippet im Text-Editor zu hinterlegen.
+In Visual Studio Code kann ein Snippet folgendermaßen konfiguriert werden:
+1. CTRL+Shift+P
+1. Preferences: Configure User Snippets
+1. bereits existierenden latex Snippet File auswählen **oder** New Global Snippets File...
+1. Snippet einfügen:
+```json
+"DHGE Figure": {
+    "prefix": "dhgefigure",
+    "body": "\\dhgefigure[H]{${1:filename}}{scale=${6:1.0}}{${2:Caption}}{fig:${3:label}}[${4:biblatex_id}][${5:Postnote}]",
+    "description": "Insert \\dhgefigure"
+}
+```
