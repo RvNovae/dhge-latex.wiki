@@ -19,3 +19,8 @@ Dafür wird der `footcite` Befehl genutzt. Dieser bietet folgende Syntax:
 ***
 Werden die oben genannten Schritte nicht durchgeführt, kommt es zu Darstellungsfehlern bei Zitaten und dem Literaturverzeichnis.
 
+***
+
+## Tipp
+Wird als "Autor" eine Firma verwendet, sollten doppelte `{}` in der `literatur.bib` verwendet werden.
+Das bewirkt Wunder.
