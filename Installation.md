@@ -11,3 +11,5 @@ Als Editor bieten sich beispielsweise [TeXstudio](https://www.texstudio.org/) un
     * **löscht** die mit git in Zusammenhang stehenden Ordner und Dateien (.git, .gitignore, .gitkeep)
 
 Das Projekt sollte sich nun bauen lassen.
+
+Wir empfehlen den `latexmk` Befehl zum kompilieren des Projekts (erfordert eine Perl Installation).
