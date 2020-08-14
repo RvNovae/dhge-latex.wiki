@@ -1,5 +1,5 @@
 # Abkürzungen
-werden in `abKurz.tex` eingetragen. Jede Abkürzung wird mit folgender Syntax versehen: 
+werden in `abk.tex` eingetragen. Jede Abkürzung wird mit folgender Syntax versehen: 
 ```
 \acro {1} [2] {3}
 ```
