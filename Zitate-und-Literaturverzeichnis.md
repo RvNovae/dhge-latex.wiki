@@ -10,6 +10,11 @@ Dafür wird der `footcite` Befehl genutzt. Dieser bietet folgende Syntax:
 \footcite[S. 42]{mapi}
 ```
 
+Alternativ kann nun auch der `supercite` Befehl verwendet werden:
+```
+\supercite[S. 42]{mapi}
+```
+
 ***
 
 **Bei jeder Änderung in `literatur.bib` müssen folgende Schritte durchgeführt werden:**
